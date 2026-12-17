@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Menang Tiga Kali Itu Umpan | KKN Desa Keji</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--navy:#12295f;--deep:#0b1c44;--gold:#f2b31b;--leaf:#3e9b3a;--ink:#17203a;--red:#b3261e;--line:#a9c4e8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:#fff;font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+.top{display:flex;align-items:center;gap:12px;padding:14px 0;font-weight:700;color:#dbe4fa;font-size:.95rem}
+.top img{width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);background:#fff}
+.hero{padding:34px 0 46px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.8rem);font-weight:700}
+.hero p{max-width:30em;color:#d3ddf5;margin:18px 0 26px;font-size:1.15rem}
+.btn{display:inline-block;font:700 1.1rem system-ui,sans-serif;padding:15px 24px;border:0;border-radius:6px;background:var(--gold);color:var(--deep);text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:4px solid #fff;outline-offset:2px}
+.sawah{display:block;width:100%;height:46px}
+.band{background:var(--deep);padding:44px 0}
+h2{font-size:clamp(1.6rem,6vw,2.2rem);margin-bottom:10px}
+.sub{color:#c3cfee;margin:0 0 24px;max-width:34em}
+.grid{display:grid;gap:22px}
+@media(min-width:720px){.grid{grid-template-columns:300px 1fr;align-items:start}}
+/* mesin */
+.mesin{background:linear-gradient(#f7c948,#d99a0b);border-radius:18px;padding:14px;box-shadow:0 8px 0 #8a5e00}
+.layar{background:var(--deep);border-radius:10px;padding:14px 10px;text-align:center}
+.saldo{font:700 1.5rem Georgia,serif;color:var(--gold)}
+.reels{display:flex;gap:8px;justify-content:center;margin:12px 0}
+.reel{width:76px;height:84px;display:grid;place-items:center;font-size:2.6rem;background:#fff;border-radius:8px;color:var(--ink)}
+.msg{min-height:3em;font-weight:700;font-size:.98rem}
+.menang{color:#7ee081}.kalah{color:#ff9d93}
+#putar{width:100%;margin-top:12px;background:var(--red);color:#fff;border-radius:10px;font-size:1.25rem;padding:16px;box-shadow:0 4px 0 #6f1510}
+/* buku bon */
+.bon{position:relative;background:#fff;color:var(--ink);border-radius:4px;padding:14px 16px 18px 52px;min-height:330px;
+ background-image:repeating-linear-gradient(transparent 0 31px,var(--line) 31px 32px);background-position:0 10px;border-left:3px double #e0605a;
+ transform:rotate(.6deg)}
+.bon h3{margin:0 0 6px;font:700 1.15rem Georgia,serif;height:32px;line-height:32px}
+.bon ol{list-style:none;margin:0;padding:0;font:1.05rem/32px "Bradley Hand","Segoe Print","Comic Sans MS",cursive}
+.bon li{display:flex;justify-content:space-between;height:32px}
+.bon .m{color:#1c7a2c}.bon .k{color:var(--red)}
+.bon .tot{font-weight:700;border-top:2px solid var(--ink)}
+.cap{position:absolute;right:12px;top:80px;transform:rotate(-14deg);border:4px solid var(--red);color:var(--red);font:700 2.2rem Georgia,serif;padding:2px 14px;border-radius:6px;opacity:0;transition:opacity .4s}
+.cap.on{opacity:.88}
+.akhir{display:none;margin-top:18px;border-left:6px solid var(--gold);padding:4px 0 4px 16px;color:#fff}
+.akhir b{color:var(--gold)}
+.mini{font-size:.9rem;color:#a9b8de;margin-top:10px}
+/* kalkulator */
+.hitung{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.hitung label{display:block;font-weight:700;margin-bottom:6px}
+.hitung input{font:1.4rem Georgia,serif;width:200px;padding:12px;border:0;border-radius:6px}
+.baris{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #2c4580;font-size:1.1rem}
+.baris b{font:700 1.5rem Georgia,serif;color:var(--gold)}
+/* tanda */
+.tanda{margin:0;padding:0;list-style:none}
+.tanda li{border-left:6px solid var(--gold);padding:2px 0 2px 16px;margin:0 0 22px}
+.tanda b{display:block;font:700 1.25rem Georgia,serif}
+.tanda span{color:#cbd6f2}
+.lapor{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+footer{padding:26px 0 36px;text-align:center;color:#b9c6e8;font-size:.95rem}
+footer b{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="w top">
+  <img src="logo-kkn.jpg" alt="Logo KKN UPGRIS 2026 Desa Keji">
+  <span>KKN UPGRIS 2026, Desa Keji</span>
+</header>
+
+<section class="w hero">
+  <h1>Menang tiga kali pertama itu umpan.</h1>
+  <p>Banyak yang mulai dari "iseng, modal kecil". Coba mesinnya sendiri di sini, pakai uang bohongan, lalu lihat catatannya.</p>
+  <a class="btn" href="#coba">Coba mesinnya</a>
+</section>
+
+<svg class="sawah" viewBox="0 0 760 46" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 46V30Q95 8 190 26T380 22T570 28T760 14V46Z" fill="#0b1c44"/>
+  <path d="M0 46V40Q120 24 250 38T500 36T760 30V46Z" fill="#3e9b3a" opacity=".85"/>
+</svg>
+
+<section class="band" id="coba">
+  <div class="w">
+    <h2>Mesin slot, uang bohongan</h2>
+    <p class="sub">Saldo awal Rp100.000. Sekali putar Rp10.000. Putar terus sampai habis, dan perhatikan buku catatan di sebelahnya.</p>
+    <div class="grid">
+      <div>
+        <div class="mesin">
+          <div class="layar">
+            <div class="saldo" id="saldo">Rp100.000</div>
+            <div class="reels" aria-live="polite">
+              <div class="reel" id="r0">🍒</div><div class="reel" id="r1">🔔</div><div class="reel" id="r2">⭐</div>
+            </div>
+            <div class="msg" id="msg">Tekan tombol merah.</div>
+          </div>
+          <button class="btn" id="putar">PUTAR  Rp10.000</button>
+        </div>
+        <p class="mini">Ini simulasi belajar. Tidak ada uang asli.</p>
+      </div>
+      <div class="bon" aria-live="polite">
+        <h3>Catatan putaran</h3>
+        <ol id="bon"></ol>
+        <div class="cap" id="cap">HABIS</div>
+      </div>
+    </div>
+    <div class="akhir" id="akhir">
+      <b>Modal Rp100.000, sisa Rp0.</b> Tiga putaran pertama menang itu memang disengaja. Setelah itu tinggal kalah. Di judi online yang asli, bandar yang mengatur hasilnya, dan kamu tidak bisa menebak atau mengakalinya. Istilah "slot gacor" cuma bahan iklan.
+      <div style="margin-top:14px"><button class="btn out" id="ulang">Ulangi dari awal</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="w" style="padding:46px 18px">
+  <h2>Kalau "cuma sedikit" tiap hari</h2>
+  <p class="sub">Uang yang hilang jarang terasa karena dicicil. Hitung sendiri.</p>
+  <div class="hitung">
+    <div><label for="hari">Habis berapa sehari? (Rp)</label>
+    <input id="hari" type="number" inputmode="numeric" value="20000" min="1000" step="5000"></div>
+  </div>
+  <div style="margin-top:16px">
+    <div class="baris"><span>Sebulan</span><b id="bln"></b></div>
+    <div class="baris"><span>Setahun</span><b id="thn"></b></div>
+  </div>
+  <p class="mini">Belum termasuk uang yang dipinjam buat "nombok" supaya balik modal.</p>
+</section>
+
+<section class="band">
+  <div class="w">
+    <h2>Cara bandar menjerat</h2>
+    <p class="sub">Polanya sama di mana-mana. Kalau kamu atau keluarga mulai merasakan ini, waspada.</p>
+    <ul class="tanda">
+      <li><b>Dikasih menang di awal</b><span>Bonus anggota baru dan menang berturut-turut itu umpan supaya kamu mau menaruh uang sungguhan.</span></li>
+      <li><b>"Hampir menang" terus</b><span>Gambar yang nyaris sama bikin penasaran, padahal memang dibuat begitu.</span></li>
+      <li><b>Nombok biar balik modal</b><span>Makin dikejar, makin dalam. Ini jebakan yang paling sering menghabiskan tabungan.</span></li>
+      <li><b>Pinjam buat main</b><span>Dari teman, tetangga, sampai pinjol ilegal. Utangnya jalan terus walau permainannya sudah berhenti.</span></li>
+      <li><b>Datang lewat link kiriman</b><span>Grup WA, komentar medsos, atau iklan di video. Jangan klik, jangan balas.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="w" style="padding:46px 18px 10px">
+  <h2>Sudah terlanjur? Masih bisa berhenti.</h2>
+  <p class="sub">Berhenti setor sekarang, jangan menunggu "balik modal". Ceritakan ke keluarga atau orang yang dipercaya, karena menanggung sendiri itu berat. Kalau sudah susah dikendalikan, datang ke Puskesmas untuk konsultasi, atau hubungi layanan kesehatan jiwa Kemenkes di 119 tekan 8.</p>
+  <div class="lapor">
+    <a class="btn" href="https://aduankonten.id" target="_blank" rel="noopener">Laporkan situs judol</a>
+    <a class="btn out" href="tel:119">Telepon 119</a>
+  </div>
+  <p class="mini">Nomor dan tautan bisa berubah, cek ulang sebelum dipakai.</p>
+</section>
+
+<footer class="w">
+  <b>KKN UPGRIS 2026</b>, Desa Keji, Ungaran Barat<br><em>Sigap, Berkarya, Nyata</em>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
+const SIM=['🍒','🔔','7️⃣','🍋','⭐'],BET=10000;
+let saldo=100000,n=0,sibuk=false,menangN=0,kalahN=0;
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+function baris(teks,nilai,cls){
+  const li=document.createElement('li');
+  li.innerHTML='<span>'+teks+'</span><span class="'+cls+'">'+nilai+'</span>';
+  $('bon').appendChild(li);
+}
+function kalahHasil(){
+  let a,b,c;
+  do{a=rnd(SIM);b=Math.random()<.55?a:rnd(SIM);c=rnd(SIM)}while(a===b&&b===c);
+  return [a,b,c];
+}
+function putar(){
+  if(sibuk||saldo<BET)return;
+  sibuk=true;saldo-=BET;n++;$('saldo').textContent=rp(saldo);
+  $('putar').disabled=true;$('msg').textContent='Memutar...';
+  const t=setInterval(()=>{for(let i=0;i<3;i++)$('r'+i).textContent=rnd(SIM)},70);
+  setTimeout(()=>{
+    clearInterval(t);let r;
+    if(n<=3){
+      const s=rnd(SIM);r=[s,s,s];saldo+=30000;menangN++;
+      $('msg').innerHTML='<span class="menang">MENANG! +Rp30.000</span>';
+      baris('Putaran '+n+', menang','+Rp20.000','m');
+    }else{
+      r=kalahHasil();kalahN++;
+      const dekat=r[0]===r[1]||r[1]===r[2]||r[0]===r[2];
+      $('msg').innerHTML='<span class="kalah">'+(dekat?'Hampir! Coba sekali lagi.':'Kalah.')+'</span>';
+      baris('Putaran '+n+', kalah','-Rp10.000','k');
+    }
+    r.forEach((s,i)=>$('r'+i).textContent=s);
+    $('saldo').textContent=rp(saldo);
+    if(saldo<BET){
+      const li=document.createElement('li');li.className='tot';
+      li.innerHTML='<span>Sisa uang</span><span class="k">Rp0</span>';$('bon').appendChild(li);
+      $('cap').classList.add('on');$('akhir').style.display='block';
+    }else $('putar').disabled=false;
+    sibuk=false;
+  },800);
+}
+function ulang(){
+  saldo=100000;n=0;menangN=0;kalahN=0;$('bon').innerHTML='';
+  $('saldo').textContent=rp(saldo);$('cap').classList.remove('on');
+  $('akhir').style.display='none';$('putar').disabled=false;$('msg').textContent='Tekan tombol merah.';
+}
+$('putar').onclick=putar;$('ulang').onclick=ulang;
+function hitung(){
+  const v=Math.max(0,Number($('hari').value)||0);
+  $('bln').textContent=rp(v*30);$('thn').textContent=rp(v*365);
+}
+$('hari').oninput=hitung;hitung();
+</script>
+</body>
+</html>
